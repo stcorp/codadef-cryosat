@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<cd:ProductClass name="CRYOSAT" last-modified="2026-08-19" xmlns:cd="http://www.stcorp.nl/coda/definition/2008/07">
+<cd:ProductClass name="CRYOSAT" last-modified="2026-12-24" xmlns:cd="http://www.stcorp.nl/coda/definition/2008/07">
   <cd:Description>CRYOSAT products</cd:Description>
   <cd:ProductType name="SAT_HKTM__">
     <cd:Description>Recorded House-Keeping Telemetry product (DBL)</cd:Description>
@@ -1680,6 +1680,14 @@
         <cd:MatchData offset="60">E</cd:MatchData>
       </cd:DetectionRule>
     </cd:ProductDefinition>
+    <cd:ProductDefinition id="SIR1SAR_FR_v2" format="hdf5" version="2">
+      <cd:Description>CS-RS-ACS-ESL-5364 3.1</cd:Description>
+      <cd:DetectionRule>
+        <cd:MatchFilename offset="0">CS_</cd:MatchFilename>
+        <cd:MatchFilename offset="8">SIR1SAR_FR</cd:MatchFilename>
+        <cd:MatchFilename offset="50">_F0</cd:MatchFilename>
+      </cd:DetectionRule>
+    </cd:ProductDefinition>
   </cd:ProductType>
   <cd:ProductType name="SIR1SAR_FR_HDR">
     <cd:Description>SIRAL FBR-SAR mode product (Rx1 channel) (HDR)</cd:Description>
@@ -1774,6 +1782,14 @@
         <cd:MatchData offset="0">PRODUCT="CS_</cd:MatchData>
         <cd:MatchData offset="17">SIR_SIN_FR</cd:MatchData>
         <cd:MatchData offset="60">E</cd:MatchData>
+      </cd:DetectionRule>
+    </cd:ProductDefinition>
+    <cd:ProductDefinition id="SIR_SIN_FR_v2" format="hdf5" version="2">
+      <cd:Description>CS-RS-ACS-ESL-5364 3.1</cd:Description>
+      <cd:DetectionRule>
+        <cd:MatchFilename offset="0">CS_</cd:MatchFilename>
+        <cd:MatchFilename offset="8">SIR_SIN_FR</cd:MatchFilename>
+        <cd:MatchFilename offset="50">_F0</cd:MatchFilename>
       </cd:DetectionRule>
     </cd:ProductDefinition>
   </cd:ProductType>
@@ -1926,6 +1942,14 @@
         <cd:MatchData offset="0">PRODUCT="CS_</cd:MatchData>
         <cd:MatchData offset="17">SIR_SAR_2A</cd:MatchData>
         <cd:MatchData offset="60">B</cd:MatchData>
+      </cd:DetectionRule>
+    </cd:ProductDefinition>
+    <cd:ProductDefinition id="SIR_SAR_2A_v1" format="hdf5" version="1">
+      <cd:Description>CS-RS-ACS-ESL-5265 3.1</cd:Description>
+      <cd:DetectionRule>
+        <cd:MatchFilename offset="0">CS_</cd:MatchFilename>
+        <cd:MatchFilename offset="8">SIR_SAR_2A</cd:MatchFilename>
+        <cd:MatchFilename offset="50">_F0</cd:MatchFilename>
       </cd:DetectionRule>
     </cd:ProductDefinition>
   </cd:ProductType>
@@ -2438,6 +2462,14 @@
       <cd:DetectionRule>
         <cd:MatchData offset="0">PRODUCT="CS_</cd:MatchData>
         <cd:MatchData offset="17">SIR_SARI2A</cd:MatchData>
+      </cd:DetectionRule>
+    </cd:ProductDefinition>
+    <cd:ProductDefinition id="SIR_SARI2A_v1" format="hdf5" version="1">
+      <cd:Description>CS-RS-ACS-ESL-5265 3.1</cd:Description>
+      <cd:DetectionRule>
+        <cd:MatchFilename offset="0">CS_</cd:MatchFilename>
+        <cd:MatchFilename offset="8">SIR_SARI2A</cd:MatchFilename>
+        <cd:MatchFilename offset="50">_F0</cd:MatchFilename>
       </cd:DetectionRule>
     </cd:ProductDefinition>
   </cd:ProductType>
